@@ -89,15 +89,6 @@ private fun AriaApp() {
                     )
                 },
                 bottomBar = {
-                    NavigationBar(containerColor = Color.White) {
-                        NavigationBarItem(selectedTab == AriaTab.Chat, { selectedTab = AriaTab.Chat }, icon = { Icon(Icons.Default.Home, null) }, label = { Text("گفتگو") })
-                        NavigationBarItem(selectedTab == AriaTab.History, { selectedTab = AriaTab.History }, icon = { Icon(Icons.Default.History, null) }, label = { Text("تاریخچه") })
-                        NavigationBarItem(selectedTab == AriaTab.Voice, { selectedTab = AriaTab.Voice }, icon = { Icon(Icons.Default.Mic, null) }, label = { Text("صوتی") })
-                        NavigationBarItem(selectedTab == AriaTab.Store, { selectedTab = AriaTab.Store }, icon = { Icon(Icons.Default.ShoppingBag, null) }, label = { Text("فروشگاه") })
-                        NavigationBarItem(selectedTab == AriaTab.Settings, { selectedTab = AriaTab.Settings }, icon = { Icon(Icons.Default.Settings, null) }, label = { Text("تنظیمات") })
-                    }
-                },
-                bottomBar = {
                     Column {
                         if (selectedTab == AriaTab.Chat) {
                             MessageComposer(
